@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Extensify New Tab Browser Extension
 
 Extensify is a browser extension that greets you with a message according to the time of the day and shows a different background on page refresh. With Extensify you can set your main focus task of the day and also create your own todos.
@@ -21,7 +21,7 @@ Extensify is a browser extension that greets you with a message according to the
 ## Author
 
 - Dheeraj Valiveti
-=======
+
 # Extensify – New Tab Browser Extension
 
 Extensify is a React-based browser extension that transforms your new tab page into a personalized productivity dashboard. It greets users based on the time of day, displays dynamic background wallpapers, and helps manage daily focus tasks and todos.
@@ -47,4 +47,4 @@ Extensify is a React-based browser extension that transforms your new tab page i
 
 ## Author
 **Dheeraj Valiveti**
->>>>>>> d36bbb8ab76868262bd2b8f8932c4618696d4d08
+
